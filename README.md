@@ -5,6 +5,7 @@ Tabela comparativa com o **custo mensal de morar sozinho** em 22 capitais brasil
 Números de exemplo calculados com o aluguel médio da FipeZap (setembro/2026) para um apartamento de 30 m² com 1 quarto, mais condomínio e contas, mercado, transporte e outros — todos editáveis na calculadora.
 
 **Resposta curta:** morar sozinho numa capital brasileira custa de **R$ 3.798,87** (Teresina) a **R$ 5.121,66** (São Paulo) por mês, num padrão equilibrado. São Paulo é 34,8% mais cara que Teresina. Para o líquido cobrir a conta, o salário bruto precisa ir de **R$ 4.190,31** a **R$ 6.302,39**.
+**Versão em página:** https://jhonnysabino.github.io/quanto-custa-morar-sozinho-brasil/
 
 | # | Capital | Custo mensal | Salário bruto necessário | Reserva de mudança (3 meses) |
 |--:|---|--:|--:|--:|
